@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hola, soy Laura Correa 👋
 
-<!--
-**lcorreaq/lcorreaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniera de Control y desarrolladora fullstack junior enfocada en backend con Python.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologías
+- Python
+- FastAPI
+- React
+- PostgreSQL
+- AWS
+- Docker
+- JavaScript
+- TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Actualmente aprendiendo
+- Docker
+- Java
+- Arquitectura de microservicios
+- CI/CD con GitHub Actions
+
+## 📌 Intereses
+- Desarrollo backend
+- APIs REST
+- Cloud computing
+- Automatización de procesos
+
+## 📫 Contacto
+- LinkedIn:  linkedin.com/in/laura-carolina-correa-quiroz-72179b2a9
